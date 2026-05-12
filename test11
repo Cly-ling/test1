@@ -1,0 +1,7 @@
+<h2>紫微斗数算命</h2>
+<label>出生年：</label><input id="year" type="text"><br>
+<label>出生月：</label><input id="month" type="text"><br>
+<label>出生日：</label><input id="day" type="text"><br>
+<label>出生时：</label><input id="hour" type="text"><br>
+<button id="generate">生成算命结果</button>
+<div id="result"></div>
